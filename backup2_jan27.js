@@ -33,7 +33,7 @@ function pick(){
  var f=document.getElementById('bkpick27');
  if(!f){
   f=document.createElement('input');
-  f.type='file';f.id='bkpick27';f.accept='.json,application/json,text/plain';
+  f.type='file';f.id='bkpick27';f.accept='';
   f.style.cssText='position:fixed;left:-9999px;top:0;width:1px;height:1px;opacity:0';
   document.body.appendChild(f);
   f.onchange=function(){
